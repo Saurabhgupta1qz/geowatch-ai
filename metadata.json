@@ -1,0 +1,8 @@
+{
+  "name": "GeoWatch AI",
+  "description": "AI-powered environmental intelligence platform detecting illegal mining, deforestation, land encroachment, and land-use changes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
